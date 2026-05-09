@@ -1,0 +1,43 @@
+well_name: H101_tail_liner_demo
+description: >
+  呼101井尾管固井顶替效率模拟的脱敏示例。该数据用于展示 Agent 驱动的多井/分段计算流程，
+  不代表现场最终解释结果。模型重点刻画偏心环空宽边提前推进、窄边滞后、壁面残余和分段效率差异。
+
+segments:
+  - name: upper_liner
+    top_depth_m: 3860.0
+    bottom_depth_m: 4020.0
+    mean_gap_mm: 16.0
+    eccentricity: 0.45
+  - name: middle_liner
+    top_depth_m: 4020.0
+    bottom_depth_m: 4200.0
+    mean_gap_mm: 14.0
+    eccentricity: 0.62
+  - name: lower_liner
+    top_depth_m: 4200.0
+    bottom_depth_m: 4380.0
+    mean_gap_mm: 13.0
+    eccentricity: 0.70
+
+fluids:
+  cement_density_kg_m3: 1860.0
+  mud_density_kg_m3: 1220.0
+  spacer_density_kg_m3: 1450.0
+  cement_viscosity_pa_s: 0.13
+  mud_viscosity_pa_s: 0.038
+  diffusion_m2_s: 0.018
+
+schedule:
+  rate_m3_min: 1.25
+  cement_volume_m3: 30.0
+  spacer_volume_m3: 8.0
+  displacement_volume_m3: 24.0
+
+simulation:
+  n_depth: 140
+  n_phi: 56
+  total_time_min: 82.0
+  time_steps: 100
+  cleaning_rate: 0.86
+  mixing_width_m: 33.0

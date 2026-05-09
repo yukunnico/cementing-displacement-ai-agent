@@ -1,0 +1,9 @@
+[project]
+name = "cementing-displacement-ai-agent"
+version = "0.1.0"
+description = "AI Agent workflow for cementing displacement efficiency simulation"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "matplotlib", "PyYAML", "Pillow"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

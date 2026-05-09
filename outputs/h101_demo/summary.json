@@ -1,0 +1,24 @@
+{
+  "final_efficiency": 0.7607863136291501,
+  "cbl_quality_proxy": 0.699060503448486,
+  "channeling_index_final": 1.2461837568241554,
+  "mixing_index_final": 0.1795901366473199,
+  "wide_front_final_m": 520.0,
+  "narrow_front_final_m": 111.18036290623013,
+  "geometry_note": "phi=0 is wide side; max gap occurs at cos(phi)=1.",
+  "warnings": [
+    "lower_liner: high eccentricity may cause strong wide-side channeling."
+  ],
+  "local_diagnosis": "顶替效率中等，建议对低效率深度段进行分段复核，并比较 CBL 解释结果。",
+  "llm_note": "LLM API is not configured; using rule-based local diagnosis.",
+  "output_files": [
+    "concentration_evolution.gif",
+    "concentration_final.png",
+    "depth_profile.csv",
+    "depth_profile.png",
+    "efficiency_timeseries.csv",
+    "report.md",
+    "segment_summary.csv",
+    "timeseries.png"
+  ]
+}

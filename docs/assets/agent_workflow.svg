@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+  <rect width="980" height="420" fill="#f8fafc"/>
+  <style>
+    .box{fill:#ffffff;stroke:#334155;stroke-width:1.4;rx:16;}
+    .title{font-family:Arial, sans-serif;font-size:22px;font-weight:700;fill:#0f172a;}
+    .text{font-family:Arial, sans-serif;font-size:15px;fill:#334155;}
+    .small{font-family:Arial, sans-serif;font-size:13px;fill:#475569;}
+    .arrow{stroke:#0f766e;stroke-width:2.4;fill:none;marker-end:url(#arrow);}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <text class="title" x="38" y="44">Cementing Displacement Efficiency AI Agent</text>
+  <rect class="box" x="40" y="90" width="150" height="94"/>
+  <text class="text" x="62" y="122">井数据输入</text>
+  <text class="small" x="62" y="148">YAML / CSV</text>
+  <text class="small" x="62" y="168">井身 / 流体 / 施工</text>
+  <rect class="box" x="240" y="90" width="150" height="94"/>
+  <text class="text" x="262" y="122">参数校验</text>
+  <text class="small" x="262" y="148">缺失项检查</text>
+  <text class="small" x="262" y="168">偏心度与排量校核</text>
+  <rect class="box" x="440" y="90" width="170" height="94"/>
+  <text class="text" x="462" y="122">二维环空求解器</text>
+  <text class="small" x="462" y="148">s × phi 网格</text>
+  <text class="small" x="462" y="168">宽/窄边推进</text>
+  <rect class="box" x="660" y="90" width="140" height="94"/>
+  <text class="text" x="682" y="122">诊断引擎</text>
+  <text class="small" x="682" y="148">效率 / 通道化</text>
+  <text class="small" x="682" y="168">低效段识别</text>
+  <rect class="box" x="840" y="90" width="100" height="94"/>
+  <text class="text" x="862" y="122">输出</text>
+  <text class="small" x="862" y="148">图表</text>
+  <text class="small" x="862" y="168">报告</text>
+  <path class="arrow" d="M190 137 H240"/>
+  <path class="arrow" d="M390 137 H440"/>
+  <path class="arrow" d="M610 137 H660"/>
+  <path class="arrow" d="M800 137 H840"/>
+  <rect class="box" x="240" y="250" width="250" height="88"/>
+  <text class="text" x="262" y="282">LLM 接入层</text>
+  <text class="small" x="262" y="306">参数抽取 / 工程解释 / 报告润色</text>
+  <rect class="box" x="550" y="250" width="250" height="88"/>
+  <text class="text" x="572" y="282">多井批量计算</text>
+  <text class="small" x="572" y="306">每口井独立输出结果并汇总对比</text>
+  <path class="arrow" d="M365 250 V185"/>
+  <path class="arrow" d="M675 250 V185"/>
+</svg>

@@ -1,0 +1,4 @@
+﻿segment,top_depth_m,bottom_depth_m,length_m,mean_gap_mm,eccentricity,avg_efficiency
+upper_liner,3860.0,4020.0,160.0,16.0,0.45,0.8247875754658528
+middle_liner,4020.0,4200.0,180.0,14.0,0.62,0.7638595490259515
+lower_liner,4200.0,4380.0,180.0,13.0,0.7,0.6884188374434325

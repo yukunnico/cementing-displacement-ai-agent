@@ -1,0 +1,7 @@
+Cementing Simulation Agent Run Log
+case_path=examples/h101_tail_liner.yaml
+output_dir=outputs/h101_demo
+final_efficiency=0.7608
+cbl_quality_proxy=0.6991
+channeling_index_final=1.2462
+diagnosis=顶替效率中等，建议对低效率深度段进行分段复核，并比较 CBL 解释结果。

@@ -1,0 +1,6 @@
+# Multi-well batch input template. The first version demonstrates the data format.
+cases:
+  - case_file: examples/h101_tail_liner.yaml
+    output_dir: outputs/h101_demo
+  # - case_file: examples/another_well.yaml
+  #   output_dir: outputs/another_well
